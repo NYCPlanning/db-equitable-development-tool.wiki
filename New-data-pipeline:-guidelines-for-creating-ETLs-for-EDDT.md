@@ -1,9 +1,9 @@
 A new ETL (extract, transform, and load) pipeline needs to be created for an EDDT indicator.  For consistency across pipelines, follow the guidelines below.
 
 **Definitions:** 
-Category: High level group that encapsulates a set of indicators.
-Indicator: Describes information required by the EDDT legislation.  Contains one or more data points.
-Data Point: A number or values that describes one piece of information.  Many data points makeup a single indicator.
+* Category: High level group that encapsulates a set of indicators.
+* Indicator: Describes information required by the EDDT legislation.  Contains one or more data points.
+* Data Point: A number or values that describes one piece of information.  Many data points makeup a single indicator.
 
 1. Create a new branch for the indicator.
 2. Create a new folder for the category, if needed, in the `aggregate` folder.  Naming convention for files is lowercase with underscores.
