@@ -1,11 +1,11 @@
 A new ETL (extract, transform, and load) pipeline needs to be created for an EDDT indicator.  For consistency across pipelines, follow the guidelines below.
 
-**Definitions:** 
+## **Definitions:** 
 * Category: High level group that encapsulates a set of indicators.
 * Indicator: Describes information required by the EDDT legislation.  Contains one or more data points.
 * Data Point: A number or values that describes one piece of information.  Many data points makeup a single indicator.
 
-**Workflow:** 
+## **Workflow:** 
 1. Create a new branch for the indicator.
 2. Create a new folder for the category, if needed, in the `aggregate` folder.  Naming convention for files is lowercase with underscores.
 3. Create a workflow in the appropriate folder to ingest the raw data, transform the attributes to what's required by the indicator specs, and add the fields/data points to the master output file.  All scripts/files associated with the indicator should include the indicator name.
@@ -17,3 +17,12 @@ A new ETL (extract, transform, and load) pipeline needs to be created for an EDD
 * Roll up data from PUMA level to report data at Brough and City wide level.
 4. Submit the workflow and output of the subset of fields for internal review.  Once approved, branch is merged.
 5. Submit the master output file of all datapoints for all indicators in the specified group for review by SME.
+
+## **Special datasets:** 
+### PUMS
+Each datapoint will have the following fields:
+* Count
+* MOE
+* CV
+* Percent (if specified)
+* Percent MOE (if applicable)
