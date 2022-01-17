@@ -25,3 +25,13 @@ When creating a new data pipeline conform to the established naming convention a
 | :-------------: |:-------------:| :-----:|:-----|
 | income | `text` | $25,001-$50,000 | Binned income levels |
 | pct* | `numeric` | 30.22 | Percentage/rates of some attribute, in whole digits rounded to two decimal points |
+
+**Suffixes**
+| Suffix | Data type | Output example | Description |
+| :-------------: |:-------------:| :-----:|:-----|
+| pct | `numeric` | 30.22 | Percentage/rates of attribute, in whole digits rounded to two decimal points |
+| moe | `numeric` | 153 | Margin of error for attribute, in whole digits rounded to two decimal points |
+| cv | `numeric` | 28.4 | Coefficient of variation for attribute, in whole digits rounded to two decimal points |
+
+
+
