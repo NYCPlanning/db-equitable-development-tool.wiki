@@ -7,10 +7,10 @@ When creating a new data pipeline conform to the established naming convention a
 | puma |`varchar(5)`|04013 | Five digit PUMA code; left padded with '0'|
 | borough |`varchar(2)`|MN | Two character abbreviation of borough name |
 | borocode |`numeric`| 4 | Code referring to the borough (1,2,3,4, or 5)|
-| county | `text` | Kings | The name of the county |
+| county | `text` | Kings | Name of the county |
 | fips_county|`varchar(5)`|36001| US Census Bureau county code |
-| city |`text`| NYC| The abbreviation of the city name |
-| state | `text` | New York | The name of the state |
+| city |`text`| NYC| Abbreviation of the city name |
+| state | `text` | New York | Name of the state |
 | fips_state |`numeric`| 36| US Census Bureau state code |
 
 **Temporal attributes**
