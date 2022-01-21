@@ -5,4 +5,14 @@ To learn about the ingestion process for all other source data, refer to the [da
 ## PUMS
 Ingestion of PUMS data is done through an API hosted by the census bureau. Specific variables and geographic regions are specified as parameters in the GET requests sent to the API. The [Microdata Access Tool (MDAT)](https://data.census.gov/mdat/#/) was helpful in the exploratory process to find the correct survey periods, variables, and geographic regions. 
 
+### Limitations of API
+Much of the complexity in this process involves hacking around two limits of the API. 
+
+1. The first is that there is a limit on the number of records it will return. This limit isn't clearly stated anywhere, but if all survey responses across all NYC PUMAs are queried at once it returns an error. But it does return records for 1/2 of NYC PUMAs. 
+2. The second is that there is a limit on the number of variables. 
+
+
+### Files used in ingestion process
+
+
 ## HVS
