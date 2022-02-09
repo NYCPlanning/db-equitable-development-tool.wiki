@@ -20,12 +20,6 @@ When creating a new data pipeline conform to the established naming convention a
 |year_week|`IYYY-IW`|2020-35| Week the data was collected |
 |year_month|`YYYY-MM`|2020-09| Month the data was collected |
 
-**Other common attributes**
-| Field name | Data type | Output example | Description |
-| :-------------: |:-------------:| :-----:|:-----|
-| income | `text` | $25,001-$50,000 | Binned income levels |
-| pct* | `numeric` | 30.22 | Percentage/rates of some attribute, in whole digits rounded to two decimal points |
-
 **Suffixes**
 | Suffix | Data type | Output example | Description |
 | :-------------: |:-------------:| :-----:|:-----|
@@ -33,5 +27,18 @@ When creating a new data pipeline conform to the established naming convention a
 | moe | `numeric` | 153 | Margin of error for attribute, in whole digits rounded to two decimal points |
 | cv | `numeric` | 28.4 | Coefficient of variation for attribute, in whole digits rounded to two decimal points |
 
+**Other common attributes**
+| Field name | Data type | Output example | Description |
+| :-------------: |:-------------:| :-----:|:-----|
+| income | `text` | $25,001-$50,000 | Binned income levels |
+
+**Race and ethnicity**
+| Value | Description |
+| :-------------:|:-----|
+| wnh | Denotes that the attribute represents the white non-hispanic population |
+| bnh | Denotes that the attribute represents the black non-hispanic population |
+| anh | Denotes that the attribute represents the asian non-hispanic population |
+| onh | Denotes that the attribute represents the other non-hispanic population |
+| hsp | Denotes that the attribute represents the hispanic population |
 
 
