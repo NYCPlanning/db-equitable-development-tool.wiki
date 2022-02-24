@@ -1,7 +1,7 @@
 When creating a new data pipeline conform to the established naming convention and data formatting for fields to enable joins across datasets.  The convention is modeled after the PLUTO standard, which is outlined in PLUTO's [data dictionary](https://www1.nyc.gov/assets/planning/download/pdf/data-maps/open-data/pluto_datadictionary.pdf?r=20v5).  This guide is not comprehensive and will continue to grow as new common fields emerge across EDDT datasets.
 
 **General rules:**
-* Use underscores (`_`) to separate words / abbreviations.  Do not use dashes or camel case.
+* Use underscores (`_`) to separate words / abbreviations / phrases.  Do not use dashes or camel case.
 * The entire field name is in lower case.
 * Use intuitive, established, or familiar abbreviations when possible and where appropriate.  Abbreviations are useful in reducing the length of a field name.  Take abbreviations from source data (i.e. Census), subject matter experts, and other related datasets.
 * Ensure abbreviations are consistent.  If one field has an abbreviation for a word or phrase then that word or phrase should never be spelled out in another field.  Make sure that the same work and phase is represented by the same abbreviation across fields.
