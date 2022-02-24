@@ -10,7 +10,7 @@ When creating a new data pipeline conform to the established naming convention a
 
 Quality of Life:
 * If the indicator is part of a set (i.e. Health outcomes) include the abbreviation for that set:
-     * Access to transit --> transit
+     * Access to `foo` --> access
      * Educational outcomes --> edu
      * Health outcomes --> health
      * Public safety --> safety
