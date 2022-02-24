@@ -7,6 +7,7 @@ When creating a new data pipeline conform to the established naming convention a
 * Ensure abbreviations are consistent.  If one field has an abbreviation for a word or phrase then that word or phrase should never be spelled out in another field.  Make sure that the same work and phase is represented by the same abbreviation across fields.
 
 **Guidelines for specific categories:**
+
 Quality of Life:
 * If the indicator is part of a set (i.e. Health outcomes) include the abbreviation for that set:
      * Access to transit --> transit
