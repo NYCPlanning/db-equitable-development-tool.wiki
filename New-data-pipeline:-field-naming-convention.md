@@ -59,6 +59,16 @@ Quality of Life:
 | hsp | Denotes that the attribute represents the hispanic population |
 * Do not include an abbreviation for when there is no race / ethnicity breakdown; i.e. is for the total population
 
+**Income**
+| Value | Description |
+| :-------------:|:-----|
+| eli | Extremely low income |
+| vli | Very low income |
+| li | Low income |
+| mi | Moderate income |
+| midi | Middle income |
+| hi | High income |
+
 **Order of abbreviations**
 1) Race and ethnicity abbreviation is before the statistical abbreviation (i.e. `..._whn_moe`)
 
