@@ -2,9 +2,14 @@ When creating a new data pipeline conform to the established naming convention a
 
 **General rules:**
 * Use underscores (`_`) to separate words / abbreviations / phrases.  Do not use dashes (`-`) or camel case (`FooFoo`).
+* If two or three words are at the same level of importance they can be concatenated and do not need to be seperated with an underscore.
 * The entire field name is in lower case.
 * Use intuitive, established, or familiar abbreviations when possible and where appropriate.  Abbreviations are useful in reducing the length of a field name.  Take abbreviations from source data (i.e. Census), subject matter experts, and other related datasets.
 * Ensure abbreviations are consistent.  If one field has an abbreviation for a word or phrase then that word or phrase should never be spelled out in another field.  Make sure that the same work and phase is represented by the same abbreviation across fields.
+
+**Order of words and abbreviations**
+* Words and abbreviations in the field name are ordered in descending order of level of descriptiveness.  For example, if the indicator is part of a set within a category, you would first name the set, then the indicator, then any other descriptors, such as if the field is specific to race/ethnic group or if it is a percent.
+* Race and ethnicity abbreviation is before the statistical abbreviation (i.e. `..._whn_moe`)
 
 **Guidelines for specific categories:**
 
@@ -44,11 +49,6 @@ Quality of Life:
 | pct_moe | `numeric` | 153 | Coefficient of variation for the percent value of the attribute, in whole digits rounded to two decimal points |
 * Counts or estimates are not given an abbreviation
 
-**Other common attributes**
-| Field name | Data type | Output example | Description |
-| :-------------: |:-------------:| :-----:|:-----|
-| income | `text` | $25,001-$50,000 | Binned income levels |
-
 **Race and ethnicity**
 | Value | Description |
 | :-------------:|:-----|
@@ -69,6 +69,8 @@ Quality of Life:
 | midi | Middle income |
 | hi | High income |
 
-**Order of abbreviations**
-1) Race and ethnicity abbreviation is before the statistical abbreviation (i.e. `..._whn_moe`)
+**Other common attributes**
+| Field name | Data type | Output example | Description |
+| :-------------: |:-------------:| :-----:|:-----|
+| income | `text` | $25,001-$50,000 | Binned income levels |
 
