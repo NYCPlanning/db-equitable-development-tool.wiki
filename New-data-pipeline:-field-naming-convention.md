@@ -46,7 +46,7 @@ Quality of Life:
 | pct | `numeric` | 30.22 | Percentage/rates of attribute, in whole digits rounded to two decimal points |
 | moe | `numeric` | 153 | Margin of error for attribute, in whole digits rounded to two decimal points |
 | cv | `numeric` | 28.4 | Coefficient of variation for the attribute, in whole digits rounded to two decimal points |
-| pct_moe | `numeric` | 153 | Coefficient of variation for the percent value of the attribute, in whole digits rounded to two decimal points |
+| pct_moe | `numeric` | 153 | Margin of error for the percent value of the attribute, in whole digits rounded to two decimal points |
 * Counts or estimates are not given an abbreviation
 
 **Race and ethnicity**
