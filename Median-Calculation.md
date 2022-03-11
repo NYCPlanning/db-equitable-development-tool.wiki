@@ -33,4 +33,8 @@ some corner cases are handled through bottom coding, total count is 0 (median is
 
 Then finally, we are ready to do the linear interpolation by placing the median within its bin by using the its bin width. 
 
+## MOE 
+
+for a quick overview of design factor. Also refer to the PFF wiki page. 
+
 The main difference between this and original workflow is the operation now is performed on dataframe level instead of the row level as before.  
