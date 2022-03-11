@@ -18,8 +18,19 @@ the returned results from the previous function is `geo_bin_counts`. It is multi
 ### bins_to_median_MOE
 this does what it sounds like. Turning each puma-level cumulative frequency dataframe into median and MOE.
 
+first thing this function does is finding the index of the last bin that cumulative frequency (C) is still lower than half of the total counts (N/2). 
+```python
+    while C < N / 2 and i <= bin_counts.shape[0] - 1:
+        # Calculate cumulative frequency until half of all units are accounted for
+        print(f"C is {C}")
+        print(f"i is {i}")
+        i += 1
+        C = bin_counts.iloc[i - 1]["cum_sum"]
+    i = i - 1
+```
 
+some corner cases are handled through bottom coding, total count is 0 (median is None), and top coding. For more on bottom coding and top coding also refer [here](https://github.com/NYCPlanning/db-factfinder/wiki/Median-calculations#top-and-bottom-coding).
 
-
+Then finally, we are ready to do the linear interpolation by placing the median within its bin by using the its bin width. 
 
 The main difference between this and original workflow is the operation now is performed on dataframe level instead of the row level as before.  
