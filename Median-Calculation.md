@@ -37,4 +37,17 @@ Then finally, we are ready to do the linear interpolation by placing the median 
 
 ## MOE 
 
-for a quick overview of design factor. Also refer to the PFF wiki page. 
+for a quick overview of design factor. Also refer to the PFF wiki page.
+
+Margins of errors for medians are estimated by calculating a 1 standard error interval around a 50% proportion estimate. First, the Median class calculates the standard error of a 50% proportion (se_50) as:
+
+### get_CI_boundary
+this functions calculates the boundary bins and also the cumulative percentage for those two bins. 
+
+### get_bound
+
+
+lower_boundary 
+
+upper_boundary
+
