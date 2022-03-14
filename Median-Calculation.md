@@ -46,8 +46,7 @@ this functions calculates the boundary bins and also the cumulative percentage f
 
 ### get_bound
 
+the [PFF wiki](https://github.com/NYCPlanning/db-factfinder/wiki/Median-calculations#calculate-a-confidence-interval-around-the-median) provides a very detailed explanation for the working of this function.
 
-lower_boundary 
-
-upper_boundary
+after the lower bound and upper bound is calculated for the confidence interval, it is then used to converted of MOE with standard procesure of multiplying the .90 CI z-sore 1.645 and divided by two.
 
