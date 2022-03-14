@@ -5,7 +5,7 @@ This work really builds on top of the foundation from the [Population Fact Finde
 The main difference between this and PFF workflow is the operation now is performed on pandas dataframe level whereas the PFF is calculated row by row.  
 
 ### frequency_per_bin_geo
-this function take the PUMS sample data,  
+this function takes,  
 PUMS: the raw PUMS dataframe.  
 bins: the json data dictionary that contains the range buckets.   
 geo_col: the geography that the median will be calculated on 
