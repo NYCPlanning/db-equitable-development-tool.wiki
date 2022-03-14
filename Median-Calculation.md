@@ -1,6 +1,6 @@
 ## Median Calculation Work 
 
-This work really builds on top of the foundation from the [Population Fact Finder (PFF)](https://github.com/NYCPlanning/db-factfinder) methodology. Similar to the PFF. the median calculation is done by Linear Interpolation. For a more detailed explanation for linear interpolation, read further here.
+This work really builds on top of the foundation from the [Population Fact Finder (PFF)](https://github.com/NYCPlanning/db-factfinder) methodology. Similar to the PFF. the median calculation is done by Linear Interpolation. For a more detailed explanation for linear interpolation, read further [here](https://github.com/NYCPlanning/db-factfinder/wiki/Median-calculations#estimate-calculation).
 
 The main difference between this and PFF workflow is the operation now is performed on pandas dataframe level whereas the PFF is calculated row by row.  
 
