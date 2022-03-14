@@ -1,6 +1,8 @@
 ## Median Calculation Work 
 
-This work really builds on top of the foundation from the in the Population Fact Finder in its methodology. Similar to the PFF. the median calculation is done by Linear Interpolation to find the . For a more detailed explanation for linear interpolation, read further here.
+This work really builds on top of the foundation from the [Population Fact Finder (PFF)](https://github.com/NYCPlanning/db-factfinder) methodology. Similar to the PFF. the median calculation is done by Linear Interpolation. For a more detailed explanation for linear interpolation, read further here.
+
+The main difference between this and PFF workflow is the operation now is performed on pandas dataframe level whereas the PFF is calculated row by row.  
 
 ### frequency_per_bin_geo
 this function take the PUMS sample data,
@@ -36,5 +38,3 @@ Then finally, we are ready to do the linear interpolation by placing the median 
 ## MOE 
 
 for a quick overview of design factor. Also refer to the PFF wiki page. 
-
-The main difference between this and original workflow is the operation now is performed on dataframe level instead of the row level as before.  
