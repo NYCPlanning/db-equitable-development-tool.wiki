@@ -36,10 +36,9 @@ some corner cases are handled through bottom coding, total count is 0 (median is
 Then finally, we are ready to do the linear interpolation by placing the median within its bin by using the its bin width. 
 
 ## MOE 
+The definition for a median MOE is also given by PFF copied here below 
 
-for a quick overview of design factor. Also refer to the PFF wiki page.
-
-Margins of errors for medians are estimated by calculating a 1 standard error interval around a 50% proportion estimate. First, the Median class calculates the standard error of a 50% proportion (se_50) as:
+`Margins of errors for medians are estimated by calculating a 1 standard error interval around a 50% proportion estimate. First, the Median class calculates the standard error of a 50% proportion (se_50)`
 
 ### get_CI_boundary
 this functions calculates the boundary bins and also the cumulative percentage for those two bins. 
