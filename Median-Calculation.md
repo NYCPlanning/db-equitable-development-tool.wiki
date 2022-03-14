@@ -36,7 +36,7 @@ Then finally, we are ready to do the linear interpolation by placing the median 
 ## MOE 
 The definition for a median MOE is also given by PFF copied here below 
 
-`Margins of errors for medians are estimated by calculating a 1 standard error interval around a 50% proportion estimate. 
+`Margins of errors for medians are estimated by calculating a 1 standard error interval around a 50% proportion estimate.` 
 
 ### get_CI_boundary
 this functions calculates the boundary bins and also the cumulative percentage for those two bins. 
