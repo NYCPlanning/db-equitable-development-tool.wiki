@@ -40,14 +40,20 @@ Quality of Life:
 |year_week|`IYYY-IW`|2020-35| Week the data was collected |
 |year_month|`YYYY-MM`|2020-09| Month the data was collected |
 
+**Measures**
+| Value | Data type | Output example | Description |
+| :-------------: |:-------------:| :-----:|:-----|
+| count | `numeric` | 30.22 | The count or estimate of attribute, in whole digits rounded to two or zero decimal points depending on the attribute |
+| pct | `numeric` | 30.22 | Percentage/rates of attribute, in whole digits rounded to two decimal points |
+| rate | `numeric` | 153 | The rate of an attribute (i.e. per 100,000 residents), in whole digits rounded to two or zero decimal points depending on the attribute |
+| index | `numeric` | 28.4 | Indicates that the value is an index, in whole digits rounded to zero decimal points |
+| median | `numeric` | 153 | Indicates that the value is an median, in whole digits rounded to two decimal points or zero decimal points depending on the attribute|
+
 **Suffixes**
 | Suffix | Data type | Output example | Description |
 | :-------------: |:-------------:| :-----:|:-----|
-| pct | `numeric` | 30.22 | Percentage/rates of attribute, in whole digits rounded to two decimal points |
 | moe | `numeric` | 153 | Margin of error for attribute, in whole digits rounded to two decimal points |
 | cv | `numeric` | 28.4 | Coefficient of variation for the attribute, in whole digits rounded to two decimal points |
-| pct_moe | `numeric` | 153 | Margin of error for the percent value of the attribute, in whole digits rounded to two decimal points |
-* Counts or estimates are not given an abbreviation
 
 **Race and ethnicity**
 | Value | Description |
