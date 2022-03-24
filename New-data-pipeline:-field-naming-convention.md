@@ -70,16 +70,6 @@ Quality of Life:
 | hsp | Denotes that the attribute represents the hispanic population |
 * Do not include an abbreviation for when there is no race / ethnicity breakdown; i.e. is for the total population
 
-**Race and ethnicity aka Subgroup**
-| Value | Description |
-| :-------------:|:-----|
-| wnh | Denotes that the attribute represents the white non-hispanic population |
-| bnh | Denotes that the attribute represents the black non-hispanic population |
-| anh | Denotes that the attribute represents the asian non-hispanic population |
-| onh | Denotes that the attribute represents the other non-hispanic population |
-| hsp | Denotes that the attribute represents the hispanic population |
-* Do not include an abbreviation for when there is no race / ethnicity breakdown; i.e. is for the total population
-
 **Year**
 | Value | Description |
 | :-------------:|:-----|
@@ -106,4 +96,3 @@ Quality of Life:
 | Field name | Data type | Output example | Description |
 | :-------------: |:-------------:| :-----:|:-----|
 | income | `text` | $25,001-$50,000 | Binned income levels |
-
