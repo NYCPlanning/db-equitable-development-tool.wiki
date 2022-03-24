@@ -8,8 +8,12 @@ When creating a new data pipeline conform to the established naming convention a
 * Ensure abbreviations are consistent.  If one field has an abbreviation for a word or phrase then that word or phrase should never be spelled out in another field.  Make sure that the same work and phase is represented by the same abbreviation across fields.
 
 **Order of words and abbreviations:**
+
+subcategory_variable_subgroup_measure_variance
+
 * Words and abbreviations in the field name are ordered in descending order of level of descriptiveness.  For example, if the indicator is part of a set within a category, you would first name the set, then the indicator, then any other descriptors, such as if the field is specific to race/ethnic group or if it is a percent.
-* Race and ethnicity abbreviation is before the statistical abbreviation (i.e. `..._whn_moe`)
+* The variable can include a year if applicable
+* The subgroup and variance tokens are only added if applicable
 
 **Guidelines for specific categories:**
 
@@ -40,7 +44,7 @@ Quality of Life:
 |year_week|`IYYY-IW`|2020-35| Week the data was collected |
 |year_month|`YYYY-MM`|2020-09| Month the data was collected |
 
-**Measures**
+**Measure**
 | Value | Data type | Output example | Description |
 | :-------------: |:-------------:| :-----:|:-----|
 | count | `numeric` | 30.22 | The count or estimate of attribute, in whole digits rounded to two or zero decimal points depending on the attribute |
@@ -49,13 +53,13 @@ Quality of Life:
 | index | `numeric` | 28.4 | Indicates that the value is an index, in whole digits rounded to zero decimal points |
 | median | `numeric` | 153 | Indicates that the value is an median, in whole digits rounded to two decimal points or zero decimal points depending on the attribute|
 
-**Suffixes**
+**Variance**
 | Suffix | Data type | Output example | Description |
 | :-------------: |:-------------:| :-----:|:-----|
 | moe | `numeric` | 153 | Margin of error for attribute, in whole digits rounded to two decimal points |
 | cv | `numeric` | 28.4 | Coefficient of variation for the attribute, in whole digits rounded to two decimal points |
 
-**Race and ethnicity**
+**Race and ethnicity aka Subgroup**
 | Value | Description |
 | :-------------:|:-----|
 | wnh | Denotes that the attribute represents the white non-hispanic population |
