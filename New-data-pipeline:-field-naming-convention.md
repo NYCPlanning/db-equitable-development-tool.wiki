@@ -70,6 +70,28 @@ Quality of Life:
 | hsp | Denotes that the attribute represents the hispanic population |
 * Do not include an abbreviation for when there is no race / ethnicity breakdown; i.e. is for the total population
 
+**Race and ethnicity aka Subgroup**
+| Value | Description |
+| :-------------:|:-----|
+| wnh | Denotes that the attribute represents the white non-hispanic population |
+| bnh | Denotes that the attribute represents the black non-hispanic population |
+| anh | Denotes that the attribute represents the asian non-hispanic population |
+| onh | Denotes that the attribute represents the other non-hispanic population |
+| hsp | Denotes that the attribute represents the hispanic population |
+* Do not include an abbreviation for when there is no race / ethnicity breakdown; i.e. is for the total population
+
+**Year**
+| Value | Description |
+| :-------------:|:-----|
+| 2000 | Indicates that the attribute is derived from the 2000 Census |
+| 2010 | Indicates that the attribute is derived from the 2010 Census |
+| 2020 | Indicates that the attribute is derived from the 2020 Census |
+| 0812 | Indicates that the attribute is derived from the 2008 to 2012 5 year ACS / PUMS |
+| 1519 | Indicates that the attribute is derived from the 2015 to 2019 5 year ACS / PUMS |
+* A year is only included in the field name if the attribute is reported for 2 or more time periods in the same file
+* A year is not included if the attribute is only reported for 1 time period or a single cumulative time period
+* The year value is always 4 characters
+
 **Income**
 | Value | Description |
 | :-------------:|:-----|
