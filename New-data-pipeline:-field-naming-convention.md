@@ -13,7 +13,8 @@ subcategory_variable_subgroup_measure_variance
 
 * Words and abbreviations in the field name are ordered in descending order of level of descriptiveness.  For example, if the indicator is part of a set within a category, you would first name the set, then the indicator, then any other descriptors, such as if the field is specific to race/ethnic group or if it is a percent.
 * The variable can include a year if applicable
-* The subgroup and variance tokens are only added if applicable
+* The subcategory, subgroup, and variance tokens are only added if applicable
+* The length of the variable token varies based on what needs to be described (i.e. `lep`, `edu_ela`, and `units_occupied_owner_2000`)  
 
 **Guidelines for specific categories:**
 
